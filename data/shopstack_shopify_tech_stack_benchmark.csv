@@ -1,0 +1,43 @@
+﻿audited_at_utc,brand,domain,vertical,platform,shopify_plus_signal,theme_name,theme_store_id,total_apps_detected,email_sms_count,reviews_ugc_count,analytics_pixels_count,checkout_bnpl_count,detected_apps
+2026-12-11T08:41:24Z,Allbirds,www.allbirds.com,Apparel & Footwear,shopify,True,[DNAM Theme July 2026],,5,1,0,4,0,Attentive; Google Tag Manager; Triple Whale; Elevar; Microsoft Clarity
+2026-12-11T08:41:24Z,Gymshark,www.gymshark.com,Apparel & Footwear,shopify,False,,,1,0,0,0,0,Loop Returns
+2026-12-11T08:41:24Z,Chubbies,www.chubbiesshorts.com,Apparel & Footwear,shopify,False,,,2,0,0,1,1,Elevar; Shop Pay
+2026-12-11T08:41:24Z,Tentree,www.tentree.com,Apparel & Footwear,shopify,True,Production US - [TASK-3507] sort label bug fix,,8,2,1,2,0,Klaviyo; Attentive; Okendo; Recharge; Gladly; Rebuy; Google Tag Manager; Triple Whale
+2026-12-11T08:41:24Z,Cotopaxi,www.cotopaxi.com,Apparel & Footwear,shopify,True,Cotopaxi (Production),887,9,0,1,5,1,Yotpo; Loop Returns; Route; Google Tag Manager; Google Analytics 4; TikTok Pixel; Pinterest Tag; Elevar; Shop Pay
+2026-12-11T08:41:24Z,Vuori,vuoriclothing.com,Apparel & Footwear,shopify,False,,,5,0,1,2,1,Yotpo; Narvar; Google Tag Manager; Elevar; Klarna
+2026-12-11T08:41:24Z,Alo Yoga,www.aloyoga.com,Apparel & Footwear,shopify,True,Prod v2026.12.R22 (2026-12-10) [15c65d5],,2,1,0,1,0,Attentive; Google Tag Manager
+2026-12-11T08:41:24Z,Faherty Brand,fahertybrand.com,Apparel & Footwear,shopify,True,FAHERTY 2.0 | MAIN,,7,2,1,2,1,Klaviyo; Attentive; Yotpo; Nosto; Google Analytics 4; Elevar; Shop Pay
+2026-12-11T08:41:24Z,Tecovas,www.tecovas.com,Apparel & Footwear,shopify,False,,,2,1,0,1,0,Attentive; Elevar
+2026-12-11T08:41:24Z,Ciele Athletics,cieleathletics.com,Apparel & Footwear,shopify,True,ECLIPSE - Rich text left (copy 2026-11-19),3070,4,2,0,1,1,Klaviyo; Attentive; Microsoft Clarity; Shop Pay
+2026-12-11T08:41:24Z,Marine Layer,www.marinelayer.com,Apparel & Footwear,shopify,True,December 2026 - Category Sale,,7,1,0,4,0,Klaviyo; Gorgias; Nosto; Google Analytics 4; Triple Whale; Elevar; Microsoft Clarity
+2026-12-11T08:41:24Z,ColourPop,colourpop.com,Beauty & Personal Care,shopify,True,Colourpop\/Main,,12,2,2,5,1,Klaviyo; Attentive; Yotpo; Okendo; Gorgias; Nosto; Google Tag Manager; Google Analytics 4; Triple Whale; Elevar; Microsoft Clarity; Shop Pay
+2026-12-11T08:41:24Z,Glossier,www.glossier.com,Beauty & Personal Care,shopify,True,12\/10 | Surprise Sale,,5,1,1,1,0,Klaviyo; Yotpo; Recharge; Gorgias; Elevar
+2026-12-11T08:41:24Z,Beardbrand,www.beardbrand.com,Beauty & Personal Care,shopify,True,Split v1.0.4.0.1 [kb repo alignment],842,3,1,1,0,0,Klaviyo; Judge.me; Recharge
+2026-12-11T08:41:24Z,Native,www.nativecos.com,Beauty & Personal Care,shopify,True,"PROD Flash Sale 12\/06 + 3460,3458 + BFCM Takedown",,5,0,2,1,0,Yotpo; Bazaarvoice; Recharge; Rebuy; Google Tag Manager
+2026-12-11T08:41:24Z,Kylie Cosmetics,kyliecosmetics.com,Beauty & Personal Care,shopify,True,SYNC | 12\/11 DAY 3 DOS | DO NOT DELETE,,7,2,2,1,1,Klaviyo; Attentive; Yotpo; Bazaarvoice; Nosto; Google Tag Manager; Afterpay
+2026-12-11T08:41:24Z,Rhode,www.rhodeskin.com,Beauty & Personal Care,shopify,True,Vaan RC [Force waitlist tag],,7,1,1,3,0,Klaviyo; Okendo; Recharge; Rebuy; Google Tag Manager; Google Analytics 4; Triple Whale
+2026-12-11T08:41:24Z,Summer Fridays,summerfridays.com,Beauty & Personal Care,shopify,True,SummerFridays LIVE Theme,,7,2,0,3,1,Klaviyo; Attentive; Skio; Google Analytics 4; Triple Whale; Microsoft Clarity; Shop Pay
+2026-12-11T08:41:24Z,Dr. Squatch,www.drsquatch.com,Beauty & Personal Care,shopify,False,,,3,0,0,1,1,Gorgias; Google Analytics 4; Shop Pay
+2026-12-11T08:41:24Z,Merit Beauty,www.meritbeauty.com,Beauty & Personal Care,shopify,True,theme-v2\/main,,4,1,1,1,0,Klaviyo; Yotpo; Gladly; Northbeam
+2026-12-11T08:41:24Z,Brooklinen,www.brooklinen.com,Home & Lifestyle,shopify,True,2026-Y-1,,5,1,1,2,0,Attentive; Yotpo; Gladly; Google Analytics 4; Elevar
+2026-12-11T08:41:24Z,Ruggable,ruggable.com,Home & Lifestyle,shopify,False,,,1,0,0,1,0,Google Tag Manager
+2026-12-11T08:41:24Z,Our Place,fromourplace.com,Home & Lifestyle,shopify,True,[Deja] Electric Grill WGL 12\/7,,8,2,1,2,2,Klaviyo; Attentive; Yotpo; Gorgias; Google Tag Manager; Google Analytics 4; Klarna; Afterpay
+2026-12-11T08:41:24Z,Caraway,www.carawayhome.com,Home & Lifestyle,shopify,False,,,0,0,0,0,0,
+2026-12-11T08:41:24Z,Fellow,fellowproducts.com,Home & Lifestyle,shopify,True,3.5.1 | 12-10-2026,,5,2,1,1,1,Klaviyo; Attentive; Yotpo; Google Tag Manager; Afterpay
+2026-12-11T08:41:24Z,Parachute Home,www.parachutehome.com,Home & Lifestyle,shopify,True,Main,,7,2,1,2,0,Klaviyo; Attentive; Bazaarvoice; Gorgias; Rebuy; Elevar; Microsoft Clarity
+2026-12-11T08:41:24Z,Boll & Branch,www.bollandbranch.com,Home & Lifestyle,shopify,False,,,2,0,0,1,0,Rebuy; Google Analytics 4
+2026-12-11T08:41:24Z,Great Jones,greatjonesgoods.com,Home & Lifestyle,shopify,True,November 2026 Cookie Clean Up,,3,1,1,0,0,Klaviyo; Okendo; Rebuy
+2026-12-11T08:41:24Z,Olipop,drinkolipop.com,Food & Beverage,shopify,True,Production | ehouse,,6,1,1,1,0,Klaviyo; Bazaarvoice; Skio; Gorgias; Rebuy; Triple Whale
+2026-12-11T08:41:24Z,Liquid Death,liquiddeath.com,Food & Beverage,shopify,True,liquiddeath\/main,,8,1,2,0,3,Klaviyo; Yotpo; Bazaarvoice; Smile.io; Rebuy; Shop Pay; Klarna; Afterpay
+2026-12-11T08:41:24Z,Death Wish Coffee,www.deathwishcoffee.com,Food & Beverage,shopify,True,VD Sale+Retainer | deathwish-shopify-20\/production,,6,1,1,0,0,Klaviyo; Bazaarvoice; Ordergroove; Gorgias; Smile.io; Rebuy
+2026-12-11T08:41:24Z,Huel,huel.com,Food & Beverage,shopify,False,,,1,0,0,1,0,Google Tag Manager
+2026-12-11T08:41:24Z,Chamberlain Coffee,chamberlaincoffee.com,Food & Beverage,shopify,False,,,2,0,1,1,0,Okendo; Triple Whale
+2026-12-11T08:41:24Z,Fly By Jing,flybyjing.com,Food & Beverage,shopify,True,Holiday Shop Review,1535,4,1,1,0,0,Klaviyo; Okendo; Gorgias; Rebuy
+2026-12-11T08:41:24Z,Magic Spoon,magicspoon.com,Food & Beverage,shopify,True,magicspoon-shopify\/MAIN,,6,2,1,1,0,Klaviyo; Attentive; Okendo; Recharge; Rebuy; Elevar
+2026-12-11T08:41:24Z,Peak Design,www.peakdesign.com,Accessories & Gear,shopify,False,,,0,0,0,0,0,
+2026-12-11T08:41:24Z,Moment,www.shopmoment.com,Accessories & Gear,shopify,True,shopmoment-theme\/main,,2,1,1,0,0,Omnisend; Judge.me
+2026-12-11T08:41:24Z,Quad Lock,www.quadlockcase.com,Accessories & Gear,shopify,True,LIVE - USA,,6,1,1,3,0,Klaviyo; Yotpo; Zendesk; Google Analytics 4; TikTok Pixel; Elevar
+2026-12-11T08:41:24Z,BruMate,www.brumate.com,Accessories & Gear,shopify,False,,,3,0,0,2,0,Loop Returns; Google Analytics 4; TikTok Pixel
+2026-12-11T08:41:24Z,MVMT,www.mvmt.com,Accessories & Gear,shopify,True,MOVADO - MVMT PROD [11-16-26],,4,0,1,2,0,Yotpo; Gladly; Google Tag Manager; Elevar
+2026-12-11T08:41:24Z,Pura Vida,www.puravidabracelets.com,Accessories & Gear,shopify,True,Production,,7,1,1,3,1,Klaviyo; Judge.me; Recharge; Triple Whale; Elevar; Microsoft Clarity; Shop Pay
+2026-12-11T08:41:24Z,Mejuri,mejuri.com,Accessories & Gear,shopify,False,,,3,1,1,1,0,Postscript; Yotpo; Google Tag Manager

@@ -1,0 +1,32 @@
+﻿app_name,category,stores_detected,reachable_stores_audited,adoption_pct
+Klaviyo,Email & SMS,22,42,52.4
+Google Tag Manager,Analytics & Pixels,15,42,35.7
+Elevar,Analytics & Pixels,15,42,35.7
+Yotpo,Reviews & UGC,15,42,35.7
+Attentive,Email & SMS,14,42,33.3
+Google Analytics 4,Analytics & Pixels,12,42,28.6
+Rebuy,Loyalty & Conversion,11,42,26.2
+Triple Whale,Analytics & Pixels,9,42,21.4
+Shop Pay,Checkout & BNPL,9,42,21.4
+Gorgias,Support & Chat,9,42,21.4
+Microsoft Clarity,Analytics & Pixels,7,42,16.7
+Okendo,Reviews & UGC,7,42,16.7
+Recharge,Subscriptions,7,42,16.7
+Bazaarvoice,Reviews & UGC,6,42,14.3
+Gladly,Support & Chat,4,42,9.5
+Nosto,Loyalty & Conversion,4,42,9.5
+Afterpay,Checkout & BNPL,4,42,9.5
+Loop Returns,Returns & Post-Purchase,3,42,7.1
+TikTok Pixel,Analytics & Pixels,3,42,7.1
+Klarna,Checkout & BNPL,3,42,7.1
+Judge.me,Reviews & UGC,3,42,7.1
+Skio,Subscriptions,2,42,4.8
+Smile.io,Loyalty & Conversion,2,42,4.8
+Route,Returns & Post-Purchase,1,42,2.4
+Pinterest Tag,Analytics & Pixels,1,42,2.4
+Narvar,Returns & Post-Purchase,1,42,2.4
+Northbeam,Analytics & Pixels,1,42,2.4
+Ordergroove,Subscriptions,1,42,2.4
+Omnisend,Email & SMS,1,42,2.4
+Zendesk,Support & Chat,1,42,2.4
+Postscript,Email & SMS,1,42,2.4
